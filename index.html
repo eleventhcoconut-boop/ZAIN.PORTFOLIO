@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0A0F14" />
+  <meta
+    name="description"
+    content="Developer portfolio of Zain Murad, BS Artificial Intelligence (Batch 2026) student at NUST Balochistan Campus, Quetta."
+  />
+  <title>ZAIN MURAD — BS AI Student &amp; C++ Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="ZAIN MURAD Home">
+        <span class="brand-mark" aria-hidden="true">ZM</span>
+        <span class="brand-name">ZAIN MURAD</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active" data-nav="home">Home</a>
+        <a href="#projects-about" class="nav-link" data-nav="projects-about">Projects &amp; About</a>
+        <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+      </nav>
+
+      <button
+        type="button"
+        class="hamburger-btn"
+        id="hamburger-btn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="container mobile-nav-list" aria-label="Mobile navigation">
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#projects-about" class="mobile-nav-link">Projects &amp; About</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- Section 1: Hero Section (#home) -->
+    <section id="home" class="hero-section">
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true" style="touch-action: none;"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content" data-reveal="up">
+          <div class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>NUST Balochistan Campus · Quetta · Batch 2026</span>
+          </div>
+
+          <h1 class="hero-headline">Hi, I'm <span class="headline-accent">ZAIN MURAD</span></h1>
+
+          <p class="hero-subheadline">
+            BS Artificial Intelligence Student at NUST Balochistan Campus | C++ Developer &amp; Problem Solver
+          </p>
+
+          <p class="hero-intro">
+            First-semester AI undergraduate passionate about modular software design, algorithmic problem solving, and clean web interfaces.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects-about" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M10 4v12m0 0l-4.5-4.5M10 16l4.5-4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <a
+              href="https://github.com/eleventhcoconut-boop"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+              </svg>
+              <span>GitHub Profile</span>
+            </a>
+          </div>
+
+          <p class="hero-interact-hint" aria-hidden="true">
+            <span class="hint-dot"></span>
+            Move cursor to guide 3D tubes · Click background to randomize colors
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Projects & About (#projects-about) -->
+    <section id="projects-about" class="projects-about-section">
+      <div class="spotlight-stage" id="spotlight-stage">
+        <div class="container">
+        <div class="section-header" data-reveal="up">
+          <span class="section-eyebrow">02 / Background &amp; Work</span>
+          <h2 class="section-title">Projects &amp; About</h2>
+        </div>
+
+        <!-- About & Skills Block -->
+        <div class="about-skills-card stack-card" data-reveal="up" style="--reveal-delay: 80ms; --stack-index: 0;">
+          <div class="about-block">
+            <h3>Academic Foundation</h3>
+            <p>
+              I am pursuing a <strong>Bachelor of Science in Artificial Intelligence (2026–2030)</strong> at
+              <strong>NUST Balochistan Campus, Quetta</strong>. My coursework and personal projects focus on structured C++ programming, algorithmic thinking, and building clean, accessible web interfaces.
+            </p>
+          </div>
+
+          <div class="skills-block">
+            <h3>Core Tools &amp; Technologies</h3>
+            <div class="skills-list" role="list">
+              <span class="skill-badge skill-badge--primary" role="listitem">C++</span>
+              <span class="skill-badge" role="listitem">HTML</span>
+              <span class="skill-badge" role="listitem">CSS</span>
+              <span class="skill-badge" role="listitem">Git &amp; GitHub</span>
+              <span class="skill-badge" role="listitem">VS Code</span>
+              <span class="skill-badge" role="listitem">Draw.io</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Projects -->
+        <div class="projects-subsection stack-card stack-card--projects" style="--stack-index: 1;">
+          <h3 class="projects-subheading" data-reveal="up">Featured Projects</h3>
+          <div class="projects-grid">
+            <article class="project-card" data-reveal="up" style="--reveal-delay: 80ms;">
+              <div class="project-card-top">
+                <span class="project-index">01</span>
+                <a
+                  href="https://github.com/eleventhcoconut-boop/karez"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-github-link"
+                  aria-label="Karaz on GitHub"
+                >
+                  <span>GitHub</span>
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+              <h4 class="project-title">
+                <a
+                  href="https://github.com/eleventhcoconut-boop/karez"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-title-link"
+                >
+                  Karaz — Water Simulation
+                </a>
+              </h4>
+              <p class="project-desc">
+                Algorithmic C++ simulation modeling water distribution in the Quetta Valley using linear congruential generation and recursion.
+              </p>
+              <div class="project-tags">
+                <span class="tech-tag">C++</span>
+                <span class="tech-tag">Recursion</span>
+                <span class="tech-tag">LCG Algorithm</span>
+                <span class="tech-tag">Simulation</span>
+              </div>
+            </article>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Contact Section (#contact) -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal="up">
+          <span class="section-eyebrow">03 / Get in Touch</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Open to academic collaborations, C++ problem-solving discussions, and web development projects.
+          </p>
+        </div>
+
+        <div class="contact-card stack-card" data-reveal="up" style="--reveal-delay: 110ms; --stack-index: 2;">
+          <!-- Direct Email & Social Row -->
+          <div class="contact-direct">
+            <div class="email-box">
+              <span class="contact-label">Direct Email</span>
+              <div class="email-actions">
+                <a href="mailto:zainmurad26@gmail.com" class="email-link">
+                  zainmurad26@gmail.com
+                </a>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copy-email-btn"
+                  data-email="zainmurad26@gmail.com"
+                  aria-label="Copy email address to clipboard"
+                >
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <rect x="7" y="7" width="9" height="10" rx="1.8" stroke="currentColor" stroke-width="1.6" />
+                    <path d="M13 7V5.2A1.8 1.8 0 0011.2 3.4H5.8A1.8 1.8 0 004 5.2v6.6A1.8 1.8 0 005.8 13.6H7" stroke="currentColor" stroke-width="1.6" />
+                  </svg>
+                  <span id="copy-btn-text">Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="social-box">
+              <span class="contact-label">Social</span>
+              <a
+                href="https://github.com/eleventhcoconut-boop"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+
+          <hr class="contact-divider" />
+
+          <!-- Minimalist Send a Message Form -->
+          <form class="contact-form" id="contact-form" novalidate>
+            <h3 class="form-heading">Send a Message</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="sender-name">Name</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  placeholder="Your name"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="sender-email">Email</label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary btn-submit">
+                <span>Send Message</span>
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M3.5 10l13-6-3.5 12-3.5-4.5L3.5 10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modern Footer (Deep Obsidian & Teal Palette) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <span class="brand-mark brand-mark--footer" aria-hidden="true">ZM</span>
+          <span>ZAIN MURAD</span>
+        </a>
+        <p class="footer-tagline">
+          BS Artificial Intelligence (Batch 2026) · NUST Balochistan Campus, Quetta
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#projects-about">Projects &amp; About</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/eleventhcoconut-boop" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Zain Murad. Crafted with modular code &amp; clean design.</p>
+      <div class="palette-dots" aria-hidden="true" title="Color theme palette">
+        <span style="background: #0F3D3E"></span>
+        <span style="background: #2E6F73"></span>
+        <span style="background: #7FB3B8"></span>
+        <span style="background: #EADCC8"></span>
+        <span style="background: #C6601F"></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
